@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "PR File Stats for GitHub",
+  "description": "Shows each file's additions and deletions in GitHub's pull request file tree.",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*/*/pull/*"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

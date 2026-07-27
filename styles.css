@@ -1,0 +1,21 @@
+.gh-file-tree-diff-counts {
+  display: inline-flex;
+  flex: 0 0 auto;
+  gap: 0.35rem;
+  align-items: center;
+  margin-inline-start: 0.5rem;
+  padding-inline-end: 0.25rem;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  line-height: 1.25rem;
+  white-space: nowrap;
+}
+
+.gh-file-tree-diff-counts__additions {
+  color: var(--fgColor-success, var(--color-success-fg, #1a7f37));
+}
+
+.gh-file-tree-diff-counts__deletions {
+  color: var(--fgColor-danger, var(--color-danger-fg, #cf222e));
+}
