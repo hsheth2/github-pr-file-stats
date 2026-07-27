@@ -17,13 +17,19 @@ It supports both GitHub pull request diff routes:
 
 Renames without line changes do not get a `+0 -0` label.
 
-## Install locally
+## Install from a GitHub release
 
-1. Open `chrome://extensions`.
-2. Enable **Developer mode**.
-3. Click **Load unpacked**.
-4. Select the cloned `github-pr-file-stats` directory.
-5. Reload an open GitHub pull request's **Files changed** page.
+[Chrome only directly installs extensions hosted and signed by the Chrome Web
+Store](https://developer.chrome.com/docs/extensions/how-to/distribute).
+GitHub releases therefore require a manual developer-mode install:
+
+1. Download the ZIP from the
+   [latest GitHub release](https://github.com/hsheth2/github-pr-file-stats/releases/latest).
+2. Unzip it.
+3. Open `chrome://extensions`.
+4. Enable **Developer mode**.
+5. Click **Load unpacked** and select the unzipped directory.
+6. Reload an open GitHub pull request's **Files changed** page.
 
 ## Design
 
@@ -45,6 +51,12 @@ Run the dependency-free tests with:
 
 ```sh
 npm test
+```
+
+Build the release ZIP with:
+
+```sh
+npm run package
 ```
 
 ## License
